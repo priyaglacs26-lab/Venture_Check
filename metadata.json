@@ -1,0 +1,6 @@
+{
+  "name": "VentureCheck – Startup Idea Validator",
+  "description": "Organise startup ideas, identify risky assumptions, prepare customer interview questions, and plan validation experiments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
